@@ -4,6 +4,34 @@ All functions have been separated into separate files containing individual func
 Libraries and function prototypes have been included in header files.
 All errors are colour coded to yellow.
 
+## Commands Implemented
+- warp
+   - Same functionality as cd
+- peek
+   - Same functionality as ls
+- pastevents
+   - Same functionality as history
+   - Contains the pastevents_purge, pastevents and pastevents_execute functions.
+- proclore
+   - Prints info related to a process :
+      - pid
+      - Process Status (R/R+/S/S+/Z)
+      - Process group
+      - Virtual Memory
+      - Executable path of process
+- seek
+- activites
+   - Same as jobs
+- ping
+   - Implementation of ping command
+   - Also contains functions for handling ctrl+C, ctrl+Z, and ctrl+D.
+- fgbg
+   - Implementation of fg and bg commands
+- iman
+   - Similar to man command
+- neonate
+   - Implementation of neonate command
+
 ## Assumptions
 Below listed are few assumptions I have made while creating the shell which might be useful for you to know:
 1. The shell has a capacity to run a maximum of 20 background processes at a time.
